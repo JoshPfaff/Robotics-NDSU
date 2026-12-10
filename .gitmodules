@@ -1,0 +1,18 @@
+[submodule "desktop-tutorial"]
+	path = desktop-tutorial
+	url = https://github.com/JoshPfaff/desktop-tutorial.git
+[submodule "example_pid_control"]
+	path = example_pid_control
+	url = https://github.com/NdsuEngr321-2025s/example_pid_control.git
+[submodule "lab1_git"]
+	path = lab1_git
+	url = https://github.com/NdsuEngr321-2025s/lab1_git.git
+[submodule "lab2_encoder_JoshPfaff"]
+	path = lab2_encoder_JoshPfaff
+	url = https://github.com/NdsuEngr321-2025s/lab2_encoder_JoshPfaff.git
+[submodule "lab3_uav_g5"]
+	path = lab3_uav_g5
+	url = https://github.com/NdsuEngr321-2025s/lab3_uav_g5.git
+[submodule "lab4_robotic_arm_g5"]
+	path = lab4_robotic_arm_g5
+	url = https://github.com/NdsuEngr321-2025s/lab4_robotic_arm_g5.git
